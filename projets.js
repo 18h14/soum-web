@@ -34,7 +34,7 @@ const SITE = {
   mail: "westsoum@gmail.com",
   /* L'adresse que tu donnes à tes clients. Elle sert à fabriquer les liens de suivi.
      Change-la si tu mets un jour le site ailleurs. */
-  adresse: "https://claude.ai/artifact/SH9FBGey1NM31UwG9Q23xr",
+  adresse: "https://18h14.github.io/soum-web/",
   /* PayPal. paypalNom est le nom que le client voit au moment de payer.
      paypalQR est ton QR code : lien = l'adresse cachée dans le code, image = le dessin à scanner.
      Un client peut payer seulement quand TU as confirmé sa commande dans l'atelier.
@@ -57,9 +57,9 @@ const SITE = {
     mediateur: ""          // nom et site de ton médiateur de la consommation
   },
   hebergeur: {
-    nom: "Anthropic PBC, pour le service claude.ai",
-    adresse: "548 Market Street, PMB 90375, San Francisco, CA 94104, États-Unis",
-    contact: "support.claude.com"
+    nom: "GitHub, Inc., pour le service GitHub Pages",
+    adresse: "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis",
+    contact: "support.github.com"
   },
   /* lien = une page à ouvrir. copie = un pseudo que le visiteur copie d'un clic. */
   reseaux: [

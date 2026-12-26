@@ -1,7 +1,7 @@
 /* Les pages d'information : mentions, confidentialité, cookies, conditions, rétractation.
    Ton identité de vendeur se remplit dans projets.js, partie SITE. Fais relire ces textes avant de vendre. */
 window.PAGES_INFO=(()=>{
-const V=SITE.vendeur||{},H=SITE.hebergeur||{},MAJ='24 décembre 2026',mail=`<a href="mailto:${SITE.mail}">${SITE.mail}</a>`;
+const V=SITE.vendeur||{},H=SITE.hebergeur||{},MAJ='26 décembre 2026',mail=`<a href="mailto:${SITE.mail}">${SITE.mail}</a>`;
 const lien=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}<span class="sr">, nouvel onglet</span></a>`;
 const rang=L=>`<dl class="fl">${L.filter(l=>l[1]).map(l=>`<div><dt>${l[0]}</dt><dd>${l[1]}</dd></div>`).join('')}</dl>`;
 /* Ces morceaux se remplissent à l'affichage : l'identité peut venir de projets.js ou du formulaire « Mes infos légales » de l'atelier. */
@@ -49,7 +49,7 @@ ${D('Paiement','PayPal me transmet ton nom, ton adresse mail et le montant. Je n
 ${D('Questions posées à Mao','Tes questions et les réponses. Les réponses préparées restent sur ton appareil. Pour une question libre, la discussion en cours et le nom de la page que tu regardes partent chez Anthropic, avec ton propre compte Claude, après ton accord. Je ne les lis pas.','Répondre à ta question.','Ton consentement.','Sur ton appareil : le temps de la visite, ou jusqu\'à ce que tu l\'effaces si tu as accepté la mémoire de Mao. Chez Anthropic : selon sa politique.')}
 ${D('Coin histoire','Les fins que tu as trouvées, sur ton appareil. Quand tu demandes à Oam d\'improviser, les trois mots tirés au sort partent chez Anthropic, rien d\'autre. La lecture à voix haute est faite par ton navigateur.','Garder ta progression, et inventer une histoire.','Ton consentement.','Les fins : jusqu\'à ce que tu refuses les préférences ou que tu effaces les données du navigateur. L\'histoire improvisée n\'est pas gardée.')}
 ${D('Données techniques','L\'adresse IP et le type d\'appareil, reçus par l\'hébergeur quand il t\'envoie la page.','Afficher le site et le protéger.','L\'intérêt légitime.','Selon la politique de l\'hébergeur.')}
-<h2>Qui d'autre les reçoit</h2><ul class="pu"><li>${lien('https://www.paypal.com/fr/legalhub/paypal/privacy-full','PayPal')}, pour les paiements.</li><li>${lien('https://policies.google.com/privacy?hl=fr','Google')}, car ma boîte mail est chez Gmail.</li><li>${lien('https://www.anthropic.com/legal/privacy','Anthropic')}, qui héberge le site et fait fonctionner l'IA de Mao.</li></ul>
+<h2>Qui d'autre les reçoit</h2><ul class="pu"><li>${lien('https://www.paypal.com/fr/legalhub/paypal/privacy-full','PayPal')}, pour les paiements.</li><li>${lien('https://policies.google.com/privacy?hl=fr','Google')}, car ma boîte mail est chez Gmail.</li><li>${lien('https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement','GitHub')}, qui héberge le site.</li><li>${lien('https://www.anthropic.com/legal/privacy','Anthropic')}, pour l'IA de Mao, quand elle est disponible.</li></ul>
 <h2>Obligatoire ou pas</h2><p>Pour commander, il me faut ton prénom et ton mail, sinon je ne peux pas te répondre ni établir la facture. Tout le reste est facultatif. Tu peux visiter le site sans rien donner.</p>
 <h2>Aucune décision automatique</h2><p>Personne n'est classé, noté ou refusé par une machine. Mao donne des infos, il ne décide rien.</p>
 <h2>Hors d'Europe</h2><p>Ces entreprises peuvent traiter des données aux États-Unis. Elles décrivent leurs garanties dans les politiques ci-dessus.</p>
