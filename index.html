@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Soum, portfolio 18h14</title>
+<meta name="claude:search" content="Portfolio et boutique de Soum, designer web. Un mur de lames 3D forme son nom et réagit au curseur, le verre liquide déforme l'image. Huit projets en études de cas, direction artistique, savoir-faire, boutique de design et de sites web avec panier et PayPal, compte client, suivi de commande en six étapes, avis clients avec cinq étoiles 3D qui tournent, contact. Mao, un chat IA en 3D, répond aux questions et suit les commandes. Sa page est une horloge qu'on tourne à la main. Bleu électrique, glacier, rose dragée, citron, boutons en verre. Site vitrine, book créatif.">
+<meta name="description" content="Soum, designer web. Sites, applis et univers de jeu dessinés autour d'une ambiance. Huit projets, de Pyrix à West Studio.">
+<meta name="format-detection" content="telephone=no"><meta name="author" content="Soum"><meta name="theme-color" content="#2417ff">
+<!-- À la mise en ligne, mets l'adresse complète du site devant og.jpg -->
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Soum, portfolio 18h14"><meta property="og:description" content="La journée finit. Mes idées commencent."><meta property="og:image" content="og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link id="polices" rel="stylesheet" href="polices.css">
+<link rel="stylesheet" href="style.css">
+<style>
+#load{position:fixed;inset:0;z-index:80;background:#2417ff;color:#e6ebf1;display:none;overflow:hidden}.js #load{display:block}
+#load svg{position:absolute;left:50%;top:50%;width:230vmax;height:230vmax;margin:-115vmax;overflow:visible}
+#load .n{position:absolute;left:max(3.4vw,18px);bottom:2vh;font:1000 min(44vw,62vh)/.74 "Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif;letter-spacing:-.02em;color:#ffb8d9;font-variant-numeric:tabular-nums}
+#load .s{position:absolute;left:max(3.4vw,18px);top:26px;right:max(3.4vw,18px);display:flex;justify-content:space-between;font:600 17px/1.4 "Host Grotesk",system-ui,sans-serif}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<div id="load" role="status" aria-label="Chargement du portfolio de Soum">
+<svg viewBox="-100 -100 200 200" aria-hidden="true"><g stroke="#e6ebf1" stroke-linecap="round" fill="none"><path id="lh" d="M0 0V-13" stroke-width="2.2"/><path id="lm" d="M0 0V-22" stroke-width="2.2"/></g><circle r="2.3" fill="#ffb8d9"/></svg>
+<div class="s" aria-hidden="true"><span>Soum, designer web</span><span id="lt">12h00</span></div><div class="n" aria-hidden="true"><span id="ln">0</span></div>
+</div>
+<script>
+/* Chargement : deux aiguilles tournent jusqu'à 18h14 au rythme des vraies ressources, puis balaient l'écran. 1,2 s au minimum, 6 s au maximum. */
+{
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,$=i=>document.getElementById(i),box=$('load'),t0=performance.now();
+let done=0,total=0,shown=0,open=false;const task=p=>{total++;Promise.resolve(p).catch(()=>{}).then(()=>done++)};
+const js=u=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=no;document.head.append(s)}),css=$('polices'),pret=css.sheet?Promise.resolve():new Promise(r=>{css.onload=css.onerror=r});
+task(pret.then(()=>Promise.all(['300','900','1000'].map(w=>document.fonts.load(w+' 40px "Sofia Sans Extra Condensed"')))));task(pret.then(()=>document.fonts.load('500 17px "Host Grotesk"')));
+if(!calm){task(js('lib/gsap.min.js').then(()=>js('lib/ScrollTrigger.min.js')));task(js('lib/lenis.min.js'))}
+task(new Promise(r=>addEventListener('page-prete',r,{once:true})));
+const pose=m=>{$('lh').style.transform=`rotate(${m/2}deg)`;$('lm').style.transform=`rotate(${m*6}deg)`},go=()=>{try{window.demarrer?.(!calm)}catch(e){console.error(e)}};
+const reveal=()=>{if(open)return;open=true;clearTimeout(limit);if(calm){go();box.remove();return}const a=performance.now();let fini=false;const end=()=>{if(!fini){fini=true;box.remove()}};setTimeout(end,1700);go();
+  const f=n=>{if(fini)return;const u=Math.min(1,Math.max(0,(n-a)/1150)),e=u<.5?4*u**3:1-(-2*u+2)**3/2,d=e*361;$('lm').style.transform=`rotate(${84+d}deg)`;$('lm').setAttribute('d','M0 0V-'+(22+e*170).toFixed(1));const m=`conic-gradient(from 84deg at 50% 50%,transparent ${d}deg,#000 ${d+.4}deg)`;box.style.webkitMaskImage=box.style.maskImage=m;u<1?requestAnimationFrame(f):end()};requestAnimationFrame(f)};
+const limit=setTimeout(()=>document.readyState==='loading'?addEventListener('DOMContentLoaded',reveal):reveal(),6000);
+const step=n=>{if(open)return;const goal=Math.min(done/total,(n-t0)/1200);shown+=(goal-shown)*.15;if(goal>=1&&shown>.988)shown=1;const m=Math.round(720+374*shown);pose(720+374*shown);$('ln').textContent=Math.round(shown*100);$('lt').textContent=String(Math.floor(m/60)).padStart(2,'0')+'h'+String(m%60).padStart(2,'0');shown===1?setTimeout(reveal,180):requestAnimationFrame(step)};requestAnimationFrame(step)
+}
+</script>
+<a class="passe" href="#projets">Aller aux projets</a>
+
+<header class="bar" id="bar">
+<a id="heure" class="v" data-mag href="#accueil" aria-label="18h14, retour à l'accueil"><svg class="mk" viewBox="-50 -50 100 100" aria-hidden="true"><path class="h" style="--r:187deg" d="M0 0V-28"/><path class="n" style="--r:84deg" d="M0 0V-46"/></svg><span>18h14</span></a>
+<nav id="onglets" class="v" aria-label="Sections"><i id="goutte"></i><a href="#a-propos">Moi</a><a href="#da">Ma patte</a><a href="#projets">Projets</a><a href="#competences">Savoir-faire</a><a href="#boutique">Boutique</a><a href="#avis">Avis</a><a href="#contact">Contact</a></nav>
+<div class="dte"><div class="duo v" role="group" aria-label="Mao, compte et panier"><button id="bmao" data-mao data-cur="cache" aria-label="Poser une question à Mao, l’assistant IA"><canvas aria-hidden="true"></canvas></button><button id="bcompte" aria-label="Mon compte"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4.2 4-6 7.500-6s6.500 1.800 7.500 6"/></svg><b hidden></b></button><button id="bsac" aria-label="Panier vide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.500h14l1 11.500H4zM8.500 11V7a3.500 3.500 0 0 1 7 0v4"/></svg><b hidden></b></button></div>
+<button id="burger" class="v b" data-mag aria-expanded="false" aria-controls="menu"><span>Menu</span><i aria-hidden="true"></i></button></div>
+</header>
+<nav id="menu" aria-label="Menu principal"><div class="lm" aria-hidden="true"></div><div class="mi"><ul id="liens"></ul><div class="vue v" aria-hidden="true"><svg class="mk" viewBox="-50 -50 100 100"><path class="h" style="--r:187deg" d="M0 0V-26"/><path class="n" style="--r:84deg" d="M0 0V-44"/></svg></div><div class="res" data-res></div></div></nav>
+
+<main id="home">
+<section id="accueil" class="clair" data-ton="clair"><div class="fix">
+<h1 class="sr">Soum, designer web. Portfolio 18h14.</h1><p class="secours T" aria-hidden="true">Soum</p>
+<canvas id="mur" data-cur="rien" aria-hidden="true"></canvas>
+<div id="carteA" class="v givre" data-flou="7"><p class="T">La journée finit.<br>Mes idées commencent.</p><div><p>Je dessine des sites web, des applis et des univers de jeu, avec une ambiance qu’on sent avant même de lire.</p><div class="rg"><a class="b v plein" data-mag href="#projets">Voir les projets<svg class="ic dr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><a class="b v" data-mag href="#boutique">La boutique</a><button id="indic" class="b v">Changer le mur</button></div></div></div>
+</div></section>
+
+<section id="a-propos" data-ton="sombre"><div class="lz"></div>
+<div class="un"><div class="deux"><h2 class="sr">Je pense en ambiances</h2><div id="l1" class="L T" data-onde aria-hidden="true">Je pense</div><canvas id="spi" aria-hidden="true"></canvas><div id="l2" class="L T" data-onde aria-hidden="true">en ambiances</div></div></div>
+<div class="bio v nuit" data-flou="9"><p>Je suis designer web. Je travaille sur des sites, des applis et des serveurs de jeu. Le support change, la question reste la même : qu’est-ce qu’on doit ressentir en arrivant ici ?</p><p>Je me forme aussi à la vente et au conseil. J’y apprends à écouter quelqu’un avant de lui proposer quoi que ce soit, et ça change ma façon de dessiner.</p></div>
+<ol class="meth"><li><h3 class="T" data-onde>J’écoute</h3><p>À qui on parle, pourquoi, et ce qu’il faut faire ressentir.</p></li><li><h3 class="T" data-onde>Je cherche</h3><p>Références, couleurs, lumière. Je choisis une direction et je m’y tiens.</p></li><li><h3 class="T" data-onde>Je dessine</h3><p>Typo, mise en page, écrans. Je recommence jusqu’à ce que ça sonne juste.</p></li><li><h3 class="T" data-onde>J’anime</h3><p>Survols, transitions, relief. Le mouvement arrive quand la base tient.</p></li></ol>
+<div class="gout"><div class="seg v" id="gs" role="group" aria-label="Ce que j'aime, ce que j'évite, ce que je veux"></div><p id="gt" class="T" aria-live="polite"></p></div>
+</section>
+
+<section id="da" data-ton="clair"><div class="lz"></div><div class="cl"><div id="lames"></div><p id="mt" class="mt T" aria-hidden="true"></p>
+<div id="carteD" class="v nuit" data-flou="3"><h2 class="T">Une heure, une couleur, un caractère</h2><p id="dt"></p><div class="seg v" id="ds" role="group" aria-label="Changer d'ambiance"></div></div></div></section>
+
+<section id="projets" data-ton="sombre"><div class="lz"></div><h2 class="sr">Projets</h2>
+<div id="vit"><div class="fix"><canvas id="cv" aria-hidden="true"></canvas><p id="vt" class="T" aria-hidden="true"></p><div id="pas" class="v nuit" role="group" aria-label="Aller à un projet"></div>
+<div id="vc" class="v nuit" data-flou="6"><div class="pt"><span id="vk"></span><span id="ve"></span></div><p class="ph" id="vp"></p><a id="vo" class="b v plein" data-mag href="#">Voir l’étude<svg class="ic dr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></div></div>
+<div class="idx"><div class="hd"><p class="T" data-t style="font-size:min(30vw,17rem)">Index</p><div class="dd" id="dd"><button class="b v" aria-expanded="false" aria-controls="pan"><span>Tout</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="pan v nuit" id="pan" data-flou="12"></div></div></div><ul id="liste"></ul></div>
+</section>
+
+<section id="competences" class="clair" data-ton="clair"><div class="lz"></div><div class="hd"><h2 class="T" data-t>Ce que je sais faire</h2><p>Pas de barres de pourcentage. Je préfère te montrer où je les ai utilisés.</p></div><div id="sk"></div></section>
+
+<section id="boutique" data-ton="clair" style="--bg:#ffb8d9"><div class="lz"></div>
+<div class="bt"><h2 class="T" data-t>La boutique</h2><p>Choisis un service, coche tes options, le prix se met à jour sous tes yeux. Tu paies par PayPal, une fois qu’on est d’accord.</p></div>
+<div id="etal"><div class="lb" aria-hidden="true"></div><div class="sc"><p id="en" class="T" aria-hidden="true"></p><div id="eo"><div><img alt="" width="1100" height="1100"></div></div></div>
+<div id="rayon" class="v" role="group" aria-label="Choisir un service"></div><div id="fp" class="v givre" data-flou="8" aria-live="polite"></div></div>
+<ol class="cmd"><li><h3 class="T" data-onde>Tu choisis</h3><p>Un service, des options, ou plusieurs services d’un coup.</p></li><li><h3 class="T" data-onde>Tu envoies</h3><p>Ta commande part par mail avec ton idée. Je te réponds et on cale les détails.</p></li><li><h3 class="T" data-onde>Tu paies</h3><p>Une demande PayPal arrive chez toi. Rien n’est débité tant que tu ne l’acceptes pas.</p></li><li><h3 class="T" data-onde>Tu reçois</h3><p>Tes fichiers ou ton site, avec deux séries de retouches comprises.</p></li></ol>
+<p class="cv"><button class="b v" data-mao>Une question ? Demande à Mao</button><a class="b v" href="#suivi">Suivre ma commande</a><a href="#conditions">Conditions de vente</a></p></section>
+
+<section id="avis" class="clair" data-ton="clair"><div class="lz"></div>
+<div class="avh"><h2 class="T" data-t>Alors, c’était comment ?</h2><p>Tu as travaillé avec moi ? Touche une étoile et raconte. J’affiche tous les vrais avis, les bons comme les moins bons.</p></div>
+<div id="ets" role="group" aria-label="Choisir une note"></div>
+<div class="avm"><canvas id="avma" aria-hidden="true"></canvas><p id="etm" class="T" aria-hidden="true"></p><button class="b v plein" id="avgo" data-mag>Laisser un avis<svg class="ic dr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button></div>
+<div id="avl"></div>
+<details class="don" id="avr"><summary>Comment je gère les avis</summary><div><p><b>Qui peut écrire.</b> Toute personne qui a travaillé avec moi. Je n’offre rien en échange d’un avis.</p><p><b>Le contrôle.</b> Je lis chaque avis avant de l’afficher. Quand je retrouve la commande, il porte la mention « Achat vérifié ». Sinon, il s’affiche sans cette mention.</p><p><b>Le délai.</b> Un avis s’affiche sous 7 jours. Il reste en ligne trois ans au maximum.</p><p><b>Le classement.</b> Du plus récent au plus ancien. Toujours.</p><p><b>Changer ou retirer ton avis.</b> Écris-moi, je le retire ou tu m’en envoies un nouveau. Je ne change jamais tes mots.</p><p><b>Les refus.</b> Je refuse un avis seulement s’il contient des insultes, des infos privées ou de la pub, ou s’il ne parle pas de mon travail. Je t’écris pour te dire pourquoi.</p><p><b>Un doute ?</b> Si un avis te semble faux, signale-le gratuitement à <a href="mailto:westsoum@gmail.com?subject=Doute%20sur%20un%20avis">westsoum@gmail.com</a>.</p></div></details>
+</section>
+
+<section id="coin" data-ton="sombre"><div class="lz"></div><div class="cot"><h2 class="T" data-t>Le coin histoire</h2><p>Oam connaît la vraie, celle de Soum West. Il en a aussi inventé six autres, et tu peux en changer la fin.</p><a class="b v plein" href="#histoire">Écouter la vraie<svg class="ic dr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div><div class="cop"><div class="oam"></div></div><div class="coe"></div></section>
+
+<section id="contact" data-ton="sombre"><div class="lz"></div><div class="fix"><p class="secours T" aria-hidden="true" style="color:var(--drag)">Salut</p><canvas id="mur2" data-cur="rien" aria-hidden="true"></canvas>
+<div id="carteC" class="v nuit" data-flou="6"><h2 class="T">Il est 18h14.<br>On commence ?</h2><button class="b v plein" id="ecrire" data-mag>Écris-moi<svg class="ic ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M8 6h10v10"/></svg></button><p>Un site, une appli, un serveur à habiller : raconte-moi l’ambiance que tu as en tête.<span id="mel"></span><span>Pas de téléphone ici. <button type="button" class="mel" data-mao>Demande à Mao</button>, il répond tout de suite.</span></p></div></div></section>
+</main>
+<main id="fiche" hidden tabindex="-1"></main>
+
+<footer data-ton="sombre"><div class="gr"><div><svg id="sig" viewBox="0 0 330 140" role="img" aria-label="Signature de Soum"><path d="M74 34C60 12 22 18 26 44c4 24 48 22 46 50-2 26-44 28-58 6"/><path d="M118 66c-22 0-28 44-6 46 24 2 30-44 6-46 8 10 22 10 34 2-6 20-8 42 6 43 14 1 24-22 28-43-4 20-6 42 6 43 8 0 12-10 16-22l8-21c-2 16-4 30-6 43 4-20 14-42 26-42s6 24 4 42c4-20 14-42 26-42s4 26 6 36 14 6 24-6"/></svg></div>
+<nav aria-labelledby="f1"><h3 id="f1">Le site</h3><ul id="fl"></ul></nav><div><h3>Me suivre</h3><ul data-res="li"></ul></div><div><h3>Besoin d’aide</h3><ul><li><a href="#suivi">Suivre ma commande</a></li><li><button data-mao>Demander à Mao</button></li><li><a href="#vie-de-mao">La vie de Mao</a></li><li><button data-compte>Mon compte</button></li><li id="atf" hidden><a href="#atelier">Mon atelier</a></li><li><button data-haut>Retour en haut</button></li></ul></div><nav aria-labelledby="f2"><h3 id="f2">Infos légales</h3><ul><li><a href="#conditions">Conditions de vente</a></li><li><a href="#retractation">Renoncer au contrat ici</a></li><li><a href="#confidentialite">Confidentialité</a></li><li><button data-cookies>Gérer mes cookies</button></li><li><a href="#mentions">Mentions légales</a></li></ul></nav></div>
+<div class="big" aria-hidden="true"><div id="maof" data-cur="cache"></div><div class="big_ T" id="fb" data-onde>18h14</div></div>
+<p class="bas"><span>© <span id="an">2026</span> Soum</span><span id="ici"></span></p></footer>
+
+<button id="haut" class="b v nuit rond" data-haut aria-label="Revenir en haut de la page"><svg class="an" viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="25" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><svg class="ic ha" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button>
+<div id="apercu" class="v" aria-hidden="true"></div><div id="toast" class="v nuit" role="status"></div><div id="stores" aria-hidden="true"></div>
+<dialog id="msg" class="v nuit" data-flou="16" aria-labelledby="mh"><form method="dialog"><button class="b v rond" id="ferme" type="button" data-ferme aria-label="Fermer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><h2 class="T" id="mh">Raconte-moi</h2><fieldset><legend>Tu veux créer quoi ?</legend><div class="chx" id="quoi"></div></fieldset><label for="amb">L’ambiance en quelques mots</label><textarea id="amb" rows="3" maxlength="600" placeholder="Une ville la nuit, un café du matin, une salle de concert…"></textarea><p style="margin:14px 0 18px" id="mi"></p><div class="rg"><a class="b v plein" id="envoi" href="#contact"></a><button type="button" class="b v" id="copiem">Copier le message</button></div></form></dialog>
+<dialog id="sac" class="v nuit tiroir" data-flou="16" aria-label="Panier"><button class="b v rond x" type="button" data-ferme aria-label="Fermer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="tr"></div></dialog>
+<dialog id="cpt" class="v nuit tiroir" data-flou="16" aria-label="Mon compte"><button class="b v rond x" type="button" data-ferme aria-label="Fermer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="tr"></div></dialog>
+<dialog id="avd" class="v nuit tiroir" data-flou="16" aria-label="Laisser un avis"><button class="b v rond x" type="button" data-ferme aria-label="Fermer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="tr"></div></dialog>
+<dialog id="paie" class="v nuit tiroir" data-flou="16" aria-label="Payer avec PayPal"><button class="b v rond x" type="button" data-ferme aria-label="Fermer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="tr"></div></dialog>
+<dialog id="mao" class="v nuit tiroir" data-flou="16" aria-labelledby="mah"><button class="b v rond x" type="button" data-ferme aria-label="Fermer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="tm"><div class="mt_"><i aria-hidden="true"></i><div><h2 class="T" id="mah">Mao</h2><p id="mst">L’IA du site</p></div><canvas id="mtete" aria-hidden="true"></canvas></div><img class="pat g" src="img/mao-patte.webp" alt="" loading="lazy" width="90" height="90"><img class="pat d" src="img/mao-patte.webp" alt="" loading="lazy" width="90" height="90"><div id="fil" role="log" aria-live="polite" tabindex="0" aria-label="Discussion avec Mao"></div><div id="sug" role="group" aria-label="Idées de questions"></div><div class="cp_"><label class="sr" for="mq">Ta question à Mao</label><textarea id="mq" rows="1" maxlength="500" placeholder="Pose ta question"></textarea><button class="b v plein rond" id="mgo" aria-label="Envoyer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button></div><p class="pm">Mao est une IA et peut se tromper. <a href="#confidentialite">Confidentialité</a><a href="#vie-de-mao">Sa vie</a><button id="mvide" hidden>Effacer la discussion</button></p></div></dialog>
+<section id="ck" class="v nuit" data-flou="12" aria-label="Cookies" hidden></section>
+<button id="chat" data-cur="cache" aria-label="Poser une question à Mao, l’assistant IA"><canvas aria-hidden="true"></canvas><span class="v givre" aria-hidden="true">Une question ?</span></button>
+<div id="cur" data-s="" aria-hidden="true"><i id="loupe" class="v" data-force="90" data-bord="34" data-flou="0"></i><span id="mot"></span><b></b></div>
+<script src="projets.js"></script><script src="pages.js"></script><script src="verre.js"></script><script src="app.js"></script><script src="cookies.js"></script><script src="boutique.js"></script><script src="suivi.js"></script><script src="avis.js"></script><script src="atelier.js"></script><script src="legal.js"></script><script src="vie.js"></script><script src="contes.js"></script><script src="scenes.js"></script><script src="voix.js"></script><script src="mao.js"></script><script src="west.js"></script><script src="histoire.js"></script>
+</body>
+</html>
