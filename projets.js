@@ -35,6 +35,9 @@ const SITE = {
   /* L'adresse que tu donnes à tes clients. Elle sert à fabriquer les liens de suivi.
      Change-la si tu mets un jour le site ailleurs. */
   adresse: "https://18h14.github.io/soum-web/",
+  /* Commandes en pause. Tant que ce texte est rempli, on peut regarder la boutique mais pas commander.
+     Pour ouvrir les ventes : remplis d'abord "vendeur" plus bas, puis écris pause: "" */
+  pause: "Les commandes ouvrent bientôt. En attendant, regarde les services et les prix.",
   /* PayPal. paypalNom est le nom que le client voit au moment de payer.
      paypalQR est ton QR code : lien = l'adresse cachée dans le code, image = le dessin à scanner.
      Un client peut payer seulement quand TU as confirmé sa commande dans l'atelier.
