@@ -31,10 +31,10 @@
    ===================================================================== */
 
 const SITE = {
-  mail: "westsoum@gmail.com",
+  mail: "bonjour@soumweb.fr",
   /* L'adresse que tu donnes à tes clients. Elle sert à fabriquer les liens de suivi.
      Change-la si tu mets un jour le site ailleurs. */
-  adresse: "https://18h14.github.io/soum-web/",
+  adresse: "https://soumweb.fr/",
   /* Commandes en pause. Tant que ce texte est rempli, on peut regarder la boutique mais pas commander.
      Pour ouvrir les ventes : remplis d'abord "vendeur" plus bas, puis écris pause: "" */
   pause: "Les commandes ouvrent bientôt. En attendant, regarde les services et les prix.",
